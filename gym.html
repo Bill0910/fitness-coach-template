@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ryan Chen｜體態改造健身教練</title>
+  <meta name="description" content="90 天打造可持續體態改造計畫。上班族減脂、初學者增肌，一對一課程與線上指導。" />
+
+  <!-- Open Graph (分享用) -->
+  <meta property="og:title" content="Ryan Chen｜體態改造健身教練" />
+  <meta property="og:description" content="不靠極端節食，建立真正能維持一輩子的訓練習慣。" />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#0b0d12;
+      --card:#121624;
+      --text:#e9edf5;
+      --muted:#a7b0c0;
+      --line:rgba(255,255,255,.10);
+      --brand:#7cf7d4;
+      --shadow: 0 16px 40px rgba(0,0,0,.45);
+      --r: 18px;
+      --max: 1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans TC", Arial, sans-serif;
+      background: radial-gradient(900px 500px at 15% 10%, rgba(124,247,212,.12), transparent 60%),
+                  radial-gradient(900px 500px at 85% 15%, rgba(124,247,212,.08), transparent 60%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:0 18px}
+    .nav{
+      position:sticky; top:0; z-index:20;
+      backdrop-filter: blur(10px);
+      background: rgba(11,13,18,.72);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:12px 0;
+    }
+    .brand{display:flex; gap:10px; align-items:center; font-weight:700; letter-spacing:.3px}
+    .dot{width:10px; height:10px; border-radius:99px; background:var(--brand); box-shadow:0 0 24px rgba(124,247,212,.6)}
+    .nav-links{display:flex; gap:14px; align-items:center; color:var(--muted); font-size:14px}
+    .nav-links a:hover{color:var(--text)}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      border:1px solid rgba(124,247,212,.35);
+      background: rgba(124,247,212,.10);
+      padding:10px 14px; border-radius:999px;
+      font-weight:650;
+    }
+    .btn:hover{background: rgba(124,247,212,.16)}
+    .btn-solid{
+      background: var(--brand);
+      color:#051016;
+      border:1px solid rgba(124,247,212,.9);
+    }
+    .btn-solid:hover{filter:brightness(1.05)}
+    .hero{
+      padding:56px 0 30px;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap:22px;
+      align-items:stretch;
+    }
+    .hero-card{
+      background: linear-gradient(180deg, rgba(18,22,36,.82), rgba(18,22,36,.55));
+      border:1px solid var(--line);
+      border-radius: var(--r);
+      box-shadow: var(--shadow);
+      padding:26px;
+      overflow:hidden;
+      position:relative;
+    }
+    .kicker{color:var(--brand); font-weight:700; letter-spacing:.12em; font-size:12px}
+    h1{margin:10px 0 10px; font-size:40px; line-height:1.15}
+    .sub{color:var(--muted); margin:0 0 18px; font-size:16px}
+    .hero-actions{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+    .chips{display:flex; gap:8px; flex-wrap:wrap; margin-top:14px}
+    .chip{
+      font-size:12px; color:var(--muted);
+      border:1px solid var(--line);
+      padding:7px 10px; border-radius:999px;
+      background: rgba(255,255,255,.03);
+    }
+    .photo{
+      background:
+        linear-gradient(180deg, rgba(11,13,18,.25), rgba(11,13,18,.85)),
+        url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1400&q=70");
+      background-size:cover;
+      background-position:center;
+      border-radius: var(--r);
+      border:1px solid var(--line);
+      box-shadow: var(--shadow);
+      padding:22px;
+      display:flex;
+      flex-direction:column;
+      justify-content:flex-end;
+      min-height: 320px;
+    }
+    .photo h3{margin:0 0 6px; font-size:18px}
+    .photo p{margin:0; color:var(--muted); font-size:14px}
+    section{padding:26px 0}
+    .sec-title{display:flex; align-items:baseline; justify-content:space-between; gap:14px; margin-bottom:12px}
+    .sec-title h2{margin:0; font-size:22px}
+    .sec-title p{margin:0; color:var(--muted); font-size:14px}
+    .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
+    .grid2{display:grid; grid-template-columns:repeat(2,1fr); gap:12px}
+    .card{
+      background: rgba(18,22,36,.62);
+      border:1px solid var(--line);
+      border-radius: var(--r);
+      padding:16px;
+    }
+    .card h3{margin:0 0 6px; font-size:16px}
+    .card p{margin:0; color:var(--muted); font-size:14px}
+    .stat{
+      display:flex; gap:12px; align-items:center;
+      padding:16px; border-radius: var(--r);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+    }
+    .stat strong{font-size:18px}
+    .stat span{color:var(--muted); font-size:13px}
+    details{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      border-radius: var(--r);
+      padding:12px 14px;
+    }
+    details summary{cursor:pointer; font-weight:650}
+    details p{margin:10px 0 0; color:var(--muted); font-size:14px}
+    .contact{
+      display:flex; gap:10px; flex-wrap:wrap; margin-top:12px
+    }
+    .footer{padding:24px 0 40px; color:var(--muted); border-top:1px solid var(--line); margin-top:10px}
+    .small{font-size:12px}
+
+    @media (max-width: 900px){
+      .hero-grid{grid-template-columns: 1fr}
+      h1{font-size:34px}
+      .grid3{grid-template-columns:1fr}
+      .grid2{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <div class="brand">
+        <span class="dot"></span>
+        <span>Ryan Chen</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#services">方案</a>
+        <a href="#results">案例</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn">預約體驗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="top">
+      <div class="hero-grid">
+        <div class="hero-card">
+          <div class="kicker">COACH / BODY RECOMP</div>
+          <h1>90 天打造可持續的<br/>體態改造計畫</h1>
+          <p class="sub">專注上班族減脂與初學者增肌。不靠極端節食，用可維持的訓練習慣把體態找回來。</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#contact">立即預約體驗課</a>
+            <a class="btn" href="#results">看成功案例</a>
+          </div>
+
+          <div class="chips">
+            <span class="chip">NASM-CPT</span>
+            <span class="chip">TRX</span>
+            <span class="chip">體脂管理</span>
+            <span class="chip">增肌雕塑</span>
+          </div>
+        </div>
+
+        <aside class="photo" aria-label="coach photo">
+          <h3>一對一｜線上指導｜小班團課</h3>
+          <p>台中 / 可遠端 · Line 快速回覆</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="sec-title">
+        <h2>為什麼選我</h2>
+        <p>流程清楚、追蹤到位，讓你看得見改變。</p>
+      </div>
+      <div class="grid3">
+        <div class="card">
+          <h3>科學化訓練</h3>
+          <p>依目標與生活作息規劃週期，避免亂練、受傷與停滯。</p>
+        </div>
+        <div class="card">
+          <h3>個人化飲食</h3>
+          <p>不硬逼極端控制，建立你做得到、能持續的飲食策略。</p>
+        </div>
+        <div class="card">
+          <h3>每週追蹤調整</h3>
+          <p>體重、體脂、圍度、表現全面追蹤，每週微調最有效。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="results">
+      <div class="sec-title">
+        <h2>成功案例</h2>
+        <p>（模板示範，可替換成真實學員）</p>
+      </div>
+      <div class="grid3">
+        <div class="stat">
+          <div>
+            <strong>-12 kg</strong><br/>
+            <span>12 週｜體重下降</span>
